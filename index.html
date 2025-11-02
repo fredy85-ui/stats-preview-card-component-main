@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,  14..32,100..900&family=Lexend+Deca&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Stats preview card component</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+ 
+</head>
+<body>
+  <main class="container">
+    <article class="tarjeta">
+      <picture class="tarjeta__hero">
+        <source media="(min-width: 900px)" srcset="images/image-header-desktop.jpg">
+        <source media="(max-width: 899px)" srcset="images/image-header-mobile.jpg">
+        <img src="images/image-header-mobile.jpg" alt="imagen business grow">
+      </picture>
+      <section class="tarjeta__info info">
+        <h1 class="info__titulo">
+          Get <span>insights</span> that help your business grow.
+        </h1>
+        <p class="info__descripcion">
+          Discover the benefits of data analytics and make better decisions regarding revenue, customer experience, and overall efficiency.
+        </p>
+        <div class="info__estadisticas">
+          <p class="info__estadisticas-companies estadisticas">
+            <span>10k+</span> COMPANIES
+          </p>
+          <p class="info__estadisticas-templates estadisticas">
+            <span>314</span>  TEMPLATES
+          </p>
+          <p class="info__estadisticas-queries estadisticas">
+            <span>12M+</span>  QUERIES
+          </p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+</body>
+</html>
